@@ -3,6 +3,6 @@ uvicorn==0.58.0
 PyJWT[crypto]==2.15.1
 requests==2.34.2
 PyYAML==6.0.5
-pydantic>=2.13.5
+pydantic>=2.14.4
 # Cerbos PDP client: the edge authorization decision is delegated to the central Cerbos PDP over HTTP.
 cerbos==0.16.1
