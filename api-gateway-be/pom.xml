@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Temporary placeholder, deleted by the follow-up commit. The module was removed in 07f15e7, but
+  GitHub's dependency graph still lists its old dependencies. Adding the file again, with none,
+  makes GitHub parse it anew.
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>io.labs64</groupId>
+    <artifactId>api-gateway-be</artifactId>
+    <version>${revision}</version>
+    <packaging>pom</packaging>
+
+    <properties>
+        <revision>0.0.0-SNAPSHOT</revision>
+    </properties>
+</project>
